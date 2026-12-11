@@ -1,0 +1,6 @@
+[user]
+	name = Sergio Becker
+	email = sergiobecker22@users.noreply.github.com
+[alias]
+	st = status -sb
+	co = checkout
